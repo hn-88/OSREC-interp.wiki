@@ -7,3 +7,13 @@ OpenSpace [session recording](https://docs.openspaceproject.com/en/releases-v0.2
 3. Run the OSRECinterp.exe (or OSRECinterp.bin on *nix) program which first prompts you to choose a final output file, which would have all the camera positions concatenated. The next few prompts then ask you to choose the "keyframe" osrectxt files, one after the other, with the required run-time between each "keyframe". 
 
 You can find some example "keyframe" osrectxt short session recording files at [this github link](https://github.com/hn-88/openspace-scripts/tree/main/user/recordings/testing%20interpolation%20of%20time).
+
+# Capabilities of various versions
+[v1.x](https://github.com/hn-88/OSREC-interp/releases/) - This release can do only the concatenation of position + orientation "keyframes". The time information in subsequent keyframes is ignored.
+
+(Upcoming) - v1.1 - code refactoring to use a C++ class for keyframes
+
+v2.0 - time interpolation
+
+v3.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline.
+
