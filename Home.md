@@ -6,7 +6,7 @@ OpenSpace [session recording](https://docs.openspaceproject.com/en/releases-v0.2
 2. Save several such short session recordings, one for each of the positions you want the camera to move through, noting that the camera would move in a straight line between keyframes. For example, if you want the initial position to be in Europe and the final position to be in India, you would probably need an intermediate keyframe over Africa or the Middle East to prevent the camera from moving "through" the Earth. Please note that only the last camera keyframe in the osrectxt file is considered, all the other lines in the appended osrectxt files are ignored.
 3. Run the OSRECinterp.exe (or OSRECinterp.bin on *nix) program which first prompts you to choose a final output file, which would have all the camera positions concatenated. The next few prompts then ask you to choose the "keyframe" osrectxt files, one after the other, with the required run-time between each "keyframe". 
 
-You can find some example "keyframe" osrectxt short session recording files at [this github link](https://github.com/hn-88/openspace-scripts/tree/main/user/recordings/testing%20interpolation%20of%20time).
+You can find some example "keyframe" osrectxt short session recording files at [this github link](https://github.com/hn-88/openspace-scripts/tree/main/user/recordings/OSREC%20tests).
 
 # Capabilities of various versions
 [v1.x](https://github.com/hn-88/OSREC-interp/releases/) - This release can do only the concatenation of position + orientation "keyframes". The time information in subsequent keyframes is ignored.
