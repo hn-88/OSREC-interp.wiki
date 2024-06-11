@@ -16,9 +16,9 @@ You can find some example "keyframe" osrectxt short session recording files at [
 # Capabilities of various versions
 [v1.x](https://github.com/hn-88/OSREC-interp/releases/) - This release can do only the concatenation of position + orientation "keyframes". The time information in subsequent keyframes is ignored.
 
-(Upcoming) - v1.1 - code refactoring to use a C++ class for keyframes
+[v1.1](https://github.com/hn-88/OSREC-interp/releases/tag/v1.1) - code refactoring to use a C++ class for keyframes
 
-v2.0 - time interpolation
+(Upcoming) - v2.0 - time interpolation
 
 v3.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline.
 
