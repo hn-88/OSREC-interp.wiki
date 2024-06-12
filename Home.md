@@ -20,5 +20,5 @@ You can find some example "keyframe" osrectxt short session recording files at [
 
 (Upcoming) - v2.0 - time interpolation
 
-v3.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline.
+v3.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline. It is also proposed to implement interpolation of intermediate positions using spherical co-ordinates instead of cartesian, to mitigate the issue of "moving through" the object in focus.
 
