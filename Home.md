@@ -1,6 +1,11 @@
 # Motivation
 OpenSpace [session recording](https://docs.openspaceproject.com/en/releases-v0.20.0/content/session-recording.html) needs us to record all the camera movements needed for smooth motion by actually performing the movements in real-time (as of version v0.20.0). The recordings produced in this manner can then be exported by using the "Output frames" option. But making all the camera movements perfectly often requires several tries, and sometimes may not work at all for more complex camera movements, especially for less skilled "OpenSpace pilots". This tool is a stopgap solution to automate the creation of session recording files. In a future release of OpenSpace, a feature for creating recordings from keyframes might be added, in which case this tool would no longer be needed.
 
+### Comparison with OpenSpace's built-in 'Go to Geo' feature
+The 'Go to Geo' lacks the following features which are implemented here:
+* Maintaining or specifying a particular camera rotation, yaw and pitch
+* Interpolating between times - for example, if we wish to move from noon in the USA to noon in India while maintaining shading. 
+
 ### References
 1. https://github.com/OpenSpace/OpenSpace/discussions/3294
 2. https://github.com/hn-88/openspace-scripts/wiki
