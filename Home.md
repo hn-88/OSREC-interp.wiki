@@ -19,6 +19,8 @@ The 'Go to Geo' lacks the following features which are implemented here:
 
 You can find some example "keyframe" osrectxt short session recording files at [this github link](https://github.com/hn-88/openspace-scripts/tree/main/user/recordings/OSREC%20tests).
 
+More examples - of Saturn instead of Earth - including time interpolation with v2.0 are at [this link](https://github.com/hn-88/openspace-scripts/tree/main/user/recordings/OSREC%20Saturn%20tests).
+
 # Capabilities of various versions
 [v1.x](https://github.com/hn-88/OSREC-interp/releases/tag/v1.0) - This release can do only the concatenation of position + orientation "keyframes". The time information in subsequent keyframes is ignored.
 
