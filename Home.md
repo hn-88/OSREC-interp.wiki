@@ -20,11 +20,11 @@ The 'Go to Geo' lacks the following features which are implemented here:
 You can find some example "keyframe" osrectxt short session recording files at [this github link](https://github.com/hn-88/openspace-scripts/tree/main/user/recordings/OSREC%20tests).
 
 # Capabilities of various versions
-[v1.x](https://github.com/hn-88/OSREC-interp/releases/) - This release can do only the concatenation of position + orientation "keyframes". The time information in subsequent keyframes is ignored.
+[v1.x](https://github.com/hn-88/OSREC-interp/releases/tag/v1.0) - This release can do only the concatenation of position + orientation "keyframes". The time information in subsequent keyframes is ignored.
 
 [v1.1](https://github.com/hn-88/OSREC-interp/releases/tag/v1.1) - code refactoring to use a C++ class for keyframes
 
-(Upcoming) - v2.0 - time interpolation
+[v2.0](https://github.com/hn-88/OSREC-interp/releases/tag/v2.0) - supports simulation time increment from one keyframe to the next.
 
-v3.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline. It is also proposed to implement interpolation of intermediate positions using spherical co-ordinates instead of cartesian, to mitigate the issue of "moving through" the object in focus.
+(Upcoming) - v3.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline. It is also proposed to implement interpolation of intermediate positions using spherical co-ordinates instead of cartesian, to mitigate the issue of "moving through" the object in focus.
 
