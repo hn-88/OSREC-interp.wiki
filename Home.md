@@ -30,3 +30,5 @@ More examples - of Saturn instead of Earth - including time interpolation with v
 
 (Upcoming) - v3.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline. It is also proposed to implement interpolation of intermediate positions using spherical co-ordinates instead of cartesian, to mitigate the issue of "moving through" the object in focus.
 
+v4.0 - support for osrec files (and not just osrectxt files).
+
