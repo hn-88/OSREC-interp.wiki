@@ -30,7 +30,9 @@ More examples - of Saturn instead of Earth - including time interpolation with v
 
 [v2.1](https://github.com/hn-88/OSREC-interp/releases/tag/v2.1) - adds a ui feature of "do not ask again", also code refactoring to use a ScriptKeyFrame class.
 
-(Upcoming) - v3.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline. It is also proposed to implement interpolation of intermediate positions using spherical co-ordinates instead of cartesian, to mitigate the issue of "moving through" the object in focus.
+[v3.0](https://github.com/hn-88/OSREC-interp/releases/tag/v3.0) - supports interpolation of intermediate positions using spherical co-ordinates instead of cartesian, to mitigate the issue of "moving through" the object in focus.
 
-v4.0 - support for osrec files (and not just osrectxt files).
+(Upcoming) - v4.0 - option to "ease in, ease out" of movements instead of simple linear interpolation using an approximation of a spline.  
+
+v5.0 - support for osrec files (and not just osrectxt files).
 
