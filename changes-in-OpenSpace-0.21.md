@@ -38,7 +38,25 @@ while the `02.00A` version are of the form
 ```
 camera 0.006228199228644371 774974206.5832883 1294645.9902661634 23575893.384243816 12552813.246479854 -0.0018417835 0.51919925 0.8539234 0.03526251 0.0010560331 F Earth
 ```
-with explanation from 
+with explanation from [this function template readCamera()](https://github.com/OpenSpace/OpenSpace/blob/f405efee00bc0df61164c40d5e1592bd1fc01c3b/src/interaction/sessionrecording.cpp#L332) for the camera position, rotation etc, and from [this function template readEntry()](https://github.com/OpenSpace/OpenSpace/blob/f405efee00bc0df61164c40d5e1592bd1fc01c3b/src/interaction/sessionrecording.cpp#L516) as well as the [function template readTimestamps()](https://github.com/OpenSpace/OpenSpace/blob/f405efee00bc0df61164c40d5e1592bd1fc01c3b/src/interaction/sessionrecording.cpp#L272)
+
+```
+00 - "camera"
+01 - timestamp representing the number of seconds since the recording has been started.
+02 - time stamp representing the simulation time in openspace represented as J2000 seconds.
+03 - camera.position.x 
+04 - camera.position.y 
+05 - camera.position.z
+06 - camera.rotation.x 
+07 - camera.rotation.y
+08 - camera.rotation.z 
+09 - camera.rotation.w
+10 - camera.scale
+11 - rotationFollowing (=='F')
+12 - camera.focusNode
+```
+
+So, the point to note is just that one timestamp (timeOS) is omitted in the new format.
 
 The main changes are in the [session recording redesign commit](https://github.com/OpenSpace/OpenSpace/commit/438d6e3dddb856de2d110c0c92abba419db558df) of mid-October 2024.
 
