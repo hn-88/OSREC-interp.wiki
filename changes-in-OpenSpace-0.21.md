@@ -60,12 +60,6 @@ So, the point to note is just that one timestamp (timeOS) is omitted in the new 
 
 The main changes are in the [session recording redesign commit](https://github.com/OpenSpace/OpenSpace/commit/438d6e3dddb856de2d110c0c92abba419db558df) of mid-October 2024.
 
-The fields seem to be described in the code as:
-
-[Camera = KeyframeNavigator::CameraPose](https://github.com/OpenSpace/OpenSpace/blob/f405efee00bc0df61164c40d5e1592bd1fc01c3b/include/openspace/interaction/sessionrecording.h#L45)
-
-https://github.com/OpenSpace/OpenSpace/blob/master/src/interaction/sessionrecordinghandler.cpp
-
 
 # New functionality
 OpenSpace 0.21 comes with a new `ShowComposer` [feature](https://docs.openspaceproject.com/latest/about/releases/changelogs/0.21.0/index.html) which allows the creation of UIs with lua scripts. This could possibly be used along with api calls to [openspace.keyframeRecording](https://docs.openspaceproject.com/latest/reference/scripting-api/openspace.keyframeRecording.html#keyframerecordingkeyframes-target) or some other api calls to recreate the functionality of OSRECinterp without having to leave OpenSpace.
