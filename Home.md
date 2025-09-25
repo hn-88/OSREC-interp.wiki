@@ -9,7 +9,7 @@ The 'Go to Geo' lacks the following features which are implemented here:
 ### References
 1. https://github.com/OpenSpace/OpenSpace/discussions/3294
 2. https://github.com/hn-88/openspace-scripts/wiki
-3. https://docs.openspaceproject.com/en/releases-v0.20.0/content/session-recording.html#ascii-file-format
+3. https://docs.openspaceproject.com/releases-v0.20/content/session-recording.html#ascii-file-format
 
 # Usage
 0. You can download the Windows exe from the [latest release](https://github.com/hn-88/OSREC-interp/releases), or compile on any platform using the instructions in the [Readme](https://github.com/hn-88/OSREC-interp/blob/main/README.md).
