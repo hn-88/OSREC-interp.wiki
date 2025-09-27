@@ -66,7 +66,7 @@ OpenSpace 0.21 comes with a new `ShowComposer` [feature](https://docs.openspacep
 
 Notes about the [addCameraKeyframe](https://docs.openspaceproject.com/latest/reference/scripting-api/openspace.keyframeRecording.html#keyframerecordingaddcamerakeyframe-list) function - 
 1. The `sequence-time` parameter taken by this function is the time for which the sequence will play on OpenSpace. So, for the first `addCameraKeyframe` call, this should ideally be `0`. If the next addCameraKeyframe call has `20` as this parameter, on playing back, 20 seconds will elapse between the first keyframe view and the second keyframe view.
-2. Simulation time is not automatically interpolated between camera keyframes. We need to calculate the speed at which simulation-time should advance, and set the speed using a `saveScriptKeyframe` call just as was done in the [OSRECinterp C++ code](https://github.com/hn-88/OSREC-interp/blob/4590ea96ac97de98dcee5288f0bc08a9d24aa42d/OSREC-interp.cpp#L676). 
+2. Simulation time is not automatically interpolated between camera keyframes. We need to calculate the speed at which simulation-time should advance, and set the speed using a `addScriptKeyframe` call just as was done in the [OSRECinterp C++ code](https://github.com/hn-88/OSREC-interp/blob/4590ea96ac97de98dcee5288f0bc08a9d24aa42d/OSREC-interp.cpp#L676). 
 
 Notes about the [saveSequence](https://docs.openspaceproject.com/latest/reference/scripting-api/openspace.keyframeRecording.html#keyframerecordingsavesequence-target) function - 
 1. It will silently fail if a full writable path is not supplied. So, in Linux, it should be somewhere user-writable. Something like `/tmp/myfile.osrectxt` would be fine, or a path like `/home/myusername/myfile.txt` should be fine.
