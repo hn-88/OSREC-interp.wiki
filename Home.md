@@ -30,6 +30,8 @@ More examples - of Saturn instead of Earth - including time interpolation with v
 
 [v2.1](https://github.com/hn-88/OSREC-interp/releases/tag/v2.1) - adds a ui feature of "do not ask again", also code refactoring to use a ScriptKeyFrame class.
 
+[v2.1](https://github.com/hn-88/OSREC-interp/releases/tag/v2.1) works with OpenSpace osrectxt recordings up to version 0.20.x only. For OpenSpace 0.21.x, please use [OpenSpace-Keyframe-concat](https://github.com/hn-88/openspace-scripts/tree/main/OpenSpace-Keyframe-concat) instead. 
+
 (Upcoming) - v2.2 - option to save or read from an ini file with the sequence of filenames, durations, etc.
 
 [v3.0](https://github.com/hn-88/OSREC-interp/releases/tag/v3.0) - supports interpolation of intermediate positions using spherical co-ordinates instead of cartesian, to mitigate the issue of "moving through" the object in focus. **Unfortunately, this feature introduces discontinuities in the camera position interpolation, hence development on this and the following features has been discontinued.**
